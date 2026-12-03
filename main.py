@@ -37,3 +37,5 @@ def main():
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+# news-image-20261203: second in-session edit; entry unchanged, output identical.
